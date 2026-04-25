@@ -1,0 +1,5 @@
+Absender,Empfänger,Betrag
+Rohstofflieferant,Schmelze,50000
+Schmelze,Fabrik,45000
+Fabrik,Lager,40000
+Lager,Rohstofflieferant,35000

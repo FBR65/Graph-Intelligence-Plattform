@@ -1,0 +1,7 @@
+Absender,Empfänger,Betrag
+  alpha gmbh  ,Beta AG,10000
+ALPHA GMBH,beta ag,5000
+Beta AG,Gamma KG,8000
+Gamma KG,  alpha gmbh,12000
+,Delta OHG,3000
+Delta OHG,,4000

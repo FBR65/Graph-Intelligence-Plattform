@@ -1,0 +1,4 @@
+Absender,Empfänger,Betrag
+Admin-Rolle,User-Rolle,1
+User-Rolle,Guest-Rolle,1
+Guest-Rolle,Admin-Rolle,1

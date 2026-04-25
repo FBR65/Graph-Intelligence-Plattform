@@ -1,0 +1,4 @@
+Absender,Empfänger,Betrag
+Auth-Service,Datenbank,1
+Datenbank,LDAP-Server,1
+LDAP-Server,Auth-Service,1
